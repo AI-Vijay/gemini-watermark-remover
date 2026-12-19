@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="312" viewBox="0 0 290 156">
+ <defs>
+  <linearGradient id="card" x1="0" y1="0" x2=".25" y2="1">
+   <stop stop-color="#425465"/><stop offset="1" stop-color="#202b39"/>
+  </linearGradient>
+  <linearGradient id="ocean" x1=".32" y1="0" x2=".67" y2="1">
+   <stop stop-color="#204858"/><stop offset="1" stop-color="#337972"/>
+  </linearGradient>
+  <linearGradient id="hill" x1="0" y1="0" x2="1" y2=".15">
+   <stop stop-color="#75f2c7"/><stop offset="1" stop-color="#43bda3"/>
+  </linearGradient>
+ </defs>
+ <g transform="rotate(12 174 82)">
+  <rect x="124" y="25" width="118" height="88" rx="13" fill="url(#card)" stroke="#7b8ca2" stroke-width="1.5"/>
+  <rect x="131" y="40" width="104" height="58" rx="5" fill="#1c2735"/>
+  <path d="M135 33h96M135 105h96" stroke="#101621" stroke-width="5" stroke-dasharray="7 6"/>
+  <path d="M181 57Q178 55 178 59V79Q178 82 181 81L198 71Q202 69 198 67Z" fill="#bdccdf"/>
+ </g>
+ <g transform="rotate(-10 108 82)">
+  <rect x="40" y="36" width="127" height="95" rx="13" fill="#253b45" stroke="#7caaa8" stroke-width="1.5"/>
+  <g>
+   <rect x="46" y="42" width="115" height="83" fill="url(#ocean)"/>
+   <circle cx="82" cy="69" r="11" fill="#ffe0a0"/>
+   <path d="M46 108L81 88Q87 84 93 89L142 125H54Q46 125 46 117Z" fill="#49a896"/>
+   <path d="M61 125L116 75Q124 67 133 76L161 101V117Q161 125 153 125Z" fill="url(#hill)"/>
+   <path d="M48 122Q80 102 124 120L143 125H54Q50 125 48 122Z" fill="#2f827c"/>
+  </g>
+ </g>
+ <g fill="#90f9d8">
+  <path d="M164 4C165 22 171 28 189 30C171 32 165 38 164 56C162 38 156 32 138 30C156 28 162 22 164 4Z"/>
+  <path d="M132 1Q132 12 143 12Q132 12 132 23Q132 12 121 12Q132 12 132 1Z" opacity=".68"/>
+  <path d="M246 94Q246 108 260 108Q246 108 246 122Q246 108 232 108Q246 108 246 94Z" opacity=".8"/>
+ </g>
+ <g fill="#8295ae"><circle cx="31" cy="48" r="2"/><circle cx="19" cy="98" r="3"/><circle cx="247" cy="41" r="2.5"/><circle cx="197" cy="134" r="2.5"/></g>
+</svg>

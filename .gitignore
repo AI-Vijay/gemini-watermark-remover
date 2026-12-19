@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.env
+.env.*
+*.desktop
+
+# Temporary files and copies exported by the app
+.gemini-*
+*-clean.png
+*-clean-*.png
+*-clean.mp4
+*-clean-*.mp4
